@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.svg" width="100%" alt="Dehazing-Algorithm — Project Banner" />
+</p>
+
 # 360° Dehazing & People Detection with Audio Alerts
 
 ## Detailed Summary
