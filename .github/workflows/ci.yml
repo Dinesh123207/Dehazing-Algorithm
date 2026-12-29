@@ -16,4 +16,4 @@ jobs:
           python-version: '3.11'
       - run: pip install --no-cache-dir opencv-contrib-python-headless numpy pytest
       - run: python -m py_compile dehaze_core.py camera_360.py normal_camera.py
-      - run: pytest tests/ -v
+      - run: python -m pytest tests/ -v
