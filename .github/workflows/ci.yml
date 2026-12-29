@@ -1,0 +1,19 @@
+name: Dehazing Algorithm CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install --no-cache-dir opencv-contrib-python-headless numpy pytest
+      - run: python -m py_compile dehaze_core.py camera_360.py normal_camera.py
+      - run: pytest tests/ -v
